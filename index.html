@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="hr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#fbfaf7">
+<meta name="description" content="Stolarija Madžar iz Livna. Blagovaonski namještaj, spavaće sobe, ugostiteljski interijeri i epoxy radovi po mjeri za BiH i Hrvatsku.">
+<title>Stolarija Madžar — Namještaj po mjeri iz Livna</title>
+<link rel="icon" href="assets/madzar.png" type="image/png">
+<link rel="preload" href="assets/blagovaonica.webp" as="image" fetchpriority="high">
+<link rel="preload" href="assets/fonts/Switzer-Variable.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="madzar.css">
+<script src="madzar.js" defer></script>
+</head>
+<body id="pocetna">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.2" cy="10.2" r="7.7"/><path d="m16 16 5.7 5.7"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="m5 8.5 7 7 7-7"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="m4 4 16 16M4 20 20 4"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 28 24"><path d="M1 8h26M1 16h26"/></symbol>
+  <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+</svg>
+<a class="skip" href="#sadrzaj" data-en="Skip to content">Preskoči na sadržaj</a>
+<header id="header">
+  <div class="topbar wrap">
+    <a class="logo" href="#pocetna"><img src="assets/madzar.png" width="1080" height="328" alt="Stolarija Madžar"></a>
+    <nav class="mainnav" aria-label="Glavna navigacija" data-label-en="Main navigation">
+      <button class="pair nav-link" id="productsToggle" aria-expanded="false" aria-controls="productMenu"><span data-en="Products">Proizvodi</span><svg class="caret"><use href="#i-down"/></svg></button>
+      <a class="nav-link" href="#projekti" data-en="Projects">Projekti</a>
+      <a class="nav-link" href="#materijali" data-en="Materials">Materijali</a>
+      <a class="nav-link" href="#o-nama" data-en="About us">O nama</a>
+      <a class="nav-link" href="#kontakt" data-en="Contact">Kontakt</a>
+    </nav>
+    <div class="site-tools">
+      <div class="lang-wrap">
+        <button class="pair" id="languageToggle" aria-expanded="false" aria-label="Odaberi jezik" data-label-en="Choose language" aria-controls="languageMenu"><span id="langLabel">HR</span><svg class="caret"><use href="#i-down"/></svg></button>
+        <div class="language-menu" id="languageMenu" hidden><button data-lang="hr" lang="hr">Hrvatski</button><button data-lang="en" lang="en">English</button></div>
+      </div>
+      <span class="divider"></span>
+      <button class="icon-btn" id="searchToggle" aria-label="Pretraži" data-label-en="Search" aria-haspopup="dialog"><svg><use href="#i-search"/></svg></button>
+      <button class="icon-btn" id="menuToggle" aria-label="Izbornik" data-label-en="Menu" aria-controls="mobileMenu" aria-expanded="false"><svg><use href="#i-menu"/></svg></button>
+    </div>
+  </div>
+  <div id="productMenu" class="drop-panel" hidden><div class="wrap menu-list" id="menuList"></div></div>
+  <nav id="mobileMenu" class="drop-panel" aria-label="Izbornik" data-label-en="Navigation" hidden>
+    <div class="wrap">
+      <a href="#proizvodi" data-en="Products">Proizvodi</a>
+      <a href="#projekti" data-en="Projects">Projekti</a>
+      <a href="#materijali" data-en="Materials">Materijali</a>
+      <a href="#o-nama" data-en="About us">O nama</a>
+      <a href="#kontakt" data-en="Contact">Kontakt</a>
+      <button class="solid" data-quote data-en="Request a quote">Zatražite ponudu</button>
+    </div>
+  </nav>
+</header>
+<div id="veil" hidden></div>
+<main id="sadrzaj">
+  <section class="hero" id="hero" aria-roledescription="carousel" aria-label="Vizualizacije namještaja" data-label-en="Furniture visualisations">
+    <div class="hero-images">
+      <img class="scene current" width="1672" height="941" src="assets/blagovaonica.webp" alt="Vizualizacija blagovaonskog stola i stolica od punog drva" fetchpriority="high">
+      <img class="scene" width="1672" height="941" src="assets/spavaca.webp" alt="Vizualizacija kreveta s ladicama" fetchpriority="low" aria-hidden="true">
+      <img class="scene" width="1672" height="941" src="assets/epoxy.webp" alt="Vizualizacija stolića od drva i smole" fetchpriority="low" aria-hidden="true">
+    </div>
+    <div class="hero-content">
+      <p class="eyebrow" data-en="Livno, BiH · Since 2016">Livno, BiH · Od 2016.</p>
+      <h1><span data-en="Bespoke">Namještaj</span> <span data-en="furniture">po mjeri</span></h1>
+      <a class="line-link hero-link" href="#proizvodi" data-en="Explore our furniture">Istraži proizvode</a>
+    </div>
+    <button type="button" id="hotspot" class="spot" aria-haspopup="dialog" aria-label="Pogledaj izvedeni projekt"><svg><use href="#i-plus"/></svg><span data-en="See the original piece">Pogledaj izvedeni rad</span></button>
+    <div class="hero-bottom">
+      <div class="progress">
+        <span id="slideNum">01</span>
+        <div id="segments"><button class="active"></button><button></button><button></button></div>
+        <span>03</span>
+      </div>
+      <div class="hero-ctrl">
+        <a href="#proizvodi/blagovaonice" id="slideLabel" aria-live="polite">Blagovaonice</a>
+        <button class="circle" id="prev" aria-label="Prethodni prikaz" data-label-en="Previous slide"><svg><use href="#i-left"/></svg></button>
+        <button class="circle" id="next" aria-label="Sljedeći prikaz" data-label-en="Next slide"><svg><use href="#i-right"/></svg></button>
+      </div>
+    </div>
+  </section>
+  <section id="proizvodi" class="products section wrap split">
+    <div class="catalog-copy">
+      <h2 class="eyebrow" data-en="Products">Proizvodi</h2>
+      <div class="catalog-items" id="categories"></div>
+    </div>
+    <button class="catalog-photo zoom-photo" id="featuredPhoto" aria-haspopup="dialog">
+      <img id="categoryPhoto" src="assets/radovi/21.webp" width="1230" height="1640" loading="lazy" alt="Blagovaonski stol i stolice">
+      <span class="photo-action"><svg><use href="#i-expand"/></svg></span>
+    </button>
+  </section>
+  <section id="projekti" class="gallery section">
+    <div class="wrap">
+      <div class="gallery-heading">
+        <h2 class="display" data-en="Our projects">Naši projekti</h2>
+        <div class="filters" id="filters" role="group" aria-label="Vrsta projekta" data-label-en="Type of project"></div>
+      </div>
+      <div id="projects" class="projects"></div>
+      <div class="show-more"><button id="showMore" class="line-link"></button></div>
+    </div>
+  </section>
+  <section id="materijali" class="materials split">
+    <img src="assets/materijali.webp" width="1254" height="1254" alt="Hrast, orah i epoksidna smola" data-alt-en="Oak, walnut and epoxy resin" loading="lazy">
+    <div class="material-content">
+      <p class="eyebrow" data-en="Materials">Materijali</p>
+      <h2 class="display" data-en="Choosing the wood">Odabir drva</h2>
+      <p data-en="The same table looks quite different in oak and walnut. We choose the grain, tone and finish together with you.">Isti stol drugačije izgleda u hrastu i orahu. S vama biramo uzorak godova, ton drva i završnu obradu.</p>
+      <div id="woods"></div>
+    </div>
+  </section>
+  <section id="o-nama" class="about wrap section split">
+    <div class="story">
+      <p class="eyebrow" data-en="About us">O nama</p>
+      <h2 class="display" data-en="Our workshop in Livno">Radionica u Livnu</h2>
+      <p data-en="Mario Madžar and his team have been making solid wood furniture in Livno since 2016. Each piece is made to order for homes, cafés and restaurants in Bosnia and Herzegovina and Croatia.">Od 2016. godine Mario Madžar i njegov tim u Livnu izrađuju namještaj od punog drva. Svaki komad radimo po narudžbi za domove, kafiće i restorane u Bosni i Hercegovini i Hrvatskoj.</p>
+      <p data-en="It helps to start with a sketch, a floor plan or a photo of your room. We discuss how you will use the furniture before deciding on dimensions, timber and the finer details of the build.">Za prvi razgovor dovoljna je skica, tlocrt ili fotografija prostora. Kad znamo kako ćete koristiti namještaj, zajedno dogovaramo dimenzije, odabir drva i detalje izrade.</p>
+      <a class="line-link" href="#kontakt" data-en="Get in touch">Javite nam se</a>
+    </div>
+    <div class="studio-photos">
+      <img src="assets/radovi/29.webp" alt="Unutrašnjost radionice u Livnu" data-alt-en="Inside the Livno workshop" loading="lazy">
+      <img src="assets/radovi/09.webp" alt="Znak Stolarije Madžar u drvu" data-alt-en="The Madžar mark in wood" loading="lazy">
+    </div>
+  </section>
+</main>
+<footer id="kontakt">
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <p class="eyebrow" data-en="Contact">Kontakt</p>
+        <h2 class="display" data-en="What would you like us to make?">Što želite izraditi?</h2>
+      </div>
+      <button class="solid light" data-quote data-en="Request a quote">Zatražite ponudu</button>
+    </div>
+    <div class="contact-grid">
+      <a class="logo" href="#pocetna"><img width="1080" height="328" src="assets/madzar.png" alt="Stolarija Madžar" loading="lazy"></a>
+      <div>
+        <h3 data-en="Workshop">Radionica</h3>
+        <p>Žirović 45, 80101 Livno</p>
+        <p data-en="Bosnia and Herzegovina">Bosna i Hercegovina</p>
+        <a class="line-link" href="https://www.google.com/maps/search/?api=1&amp;query=Stolarija+Mad%C5%BEar+Livno" target="_blank" rel="noopener" data-en="View on map">Prikaži na karti</a>
+      </div>
+      <div>
+        <h3 data-en="Phone and email">Telefon i e-mail</h3>
+        <a href="tel:+38763472132">BiH &nbsp; +387 63 472 132</a>
+        <a href="tel:+385995028776">HR &nbsp; +385 99 502 8776</a>
+        <a href="mailto:stolarijamadzar@gmail.com">stolarijamadzar@gmail.com</a>
+      </div>
+      <div>
+        <h3 data-en="Opening hours">Radno vrijeme</h3>
+        <p data-en="Monday – Friday">Ponedjeljak – petak</p>
+        <p>08:00 – 17:00</p>
+        <a href="https://wa.me/38763472132" target="_blank" rel="noopener" class="line-link">WhatsApp</a>
+      </div>
+    </div>
+    <div class="site-end">
+      <span>© 2026 Stolarija Madžar d.o.o.</span>
+      <a href="#pocetna" data-en="Back to top">Povratak na vrh</a>
+    </div>
+  </div>
+</footer>
+<dialog id="searchDialog" aria-labelledby="searchTitle">
+  <div class="search-inner">
+    <div class="modal-head"><h2 id="searchTitle" class="eyebrow" data-en="Search">Pretraži</h2><button class="close icon-btn" aria-label="Zatvori" data-label-en="Close"><svg><use href="#i-close"/></svg></button></div>
+    <div class="field-search">
+      <svg><use href="#i-search"/></svg>
+      <input type="search" id="searchInput" placeholder="Što tražite?" aria-labelledby="searchTitle" autocomplete="off" maxlength="90">
+    </div>
+    <small id="searchStatus" class="subhead" role="status"></small>
+    <div id="searchResults"></div>
+  </div>
+</dialog>
+<dialog id="photoDialog" aria-labelledby="photoTitle">
+  <div class="photo-view">
+    <button class="close circle" aria-label="Zatvori" data-label-en="Close"><svg><use href="#i-close"/></svg></button>
+    <div class="photo-stage">
+      <button class="circle" id="photoPrev" aria-label="Prethodna fotografija" data-label-en="Previous photograph"><svg><use href="#i-left"/></svg></button>
+      <img id="lightboxImg" alt="">
+      <button class="circle" id="photoNext" aria-label="Sljedeća fotografija" data-label-en="Next photograph"><svg><use href="#i-right"/></svg></button>
+    </div>
+    <div class="photo-footer">
+      <div aria-live="polite">
+        <p id="photoDesc" class="subhead"></p>
+        <h2 id="photoTitle"></h2>
+      </div>
+      <button class="line-link" data-quote="photo" data-en="Request a quote">Zatražite ponudu</button>
+    </div>
+  </div>
+</dialog>
+<dialog id="quoteDialog" aria-labelledby="quoteTitle">
+  <form class="quote-inner" id="quoteForm">
+    <div class="modal-head"><span class="eyebrow">Stolarija Madžar</span><button class="close icon-btn" type="button" aria-label="Zatvori" data-label-en="Close"><svg><use href="#i-close"/></svg></button></div>
+    <h2 id="quoteTitle" class="display" data-en="Request a quote">Zatražite ponudu</h2>
+    <label for="quoteCategory" data-en="Type of furniture">Vrsta namještaja</label>
+    <div class="select-wrap"><select id="quoteCategory"></select><svg class="caret"><use href="#i-down"/></svg></div>
+    <label for="details" data-en="Describe your project">Opišite svoj projekt</label>
+    <textarea rows="4" maxlength="800" id="details" placeholder="Okvirne mjere, materijal i mjesto ugradnje…" required></textarea>
+    <p id="quoteHint" data-en="Review and send your request in WhatsApp or your email app. You can attach a sketch or photo there.">Upit ćete moći pregledati i poslati u WhatsAppu ili aplikaciji za e-mail. Tamo možete dodati skicu ili fotografiju.</p>
+    <div class="quote-actions"><button type="submit" class="solid" value="whatsapp" data-en="Open WhatsApp">Otvori WhatsApp</button><button type="submit" class="solid outline" value="email" data-en="Open email">Otvori e-mail</button></div>
+  </form>
+</dialog>
+</body>
+</html>
